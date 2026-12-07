@@ -17,10 +17,9 @@ Today the Initiative is **one volunteer maintainer**
 this repository. There is no legal entity. That is exactly why nothing here asks you
 to trust a person:
 
-- every decision is a signed artifact you can verify yourself;
+- signed badge artifacts can be independently verified; administrative decisions are documented separately;
 - the signing key sits behind a gated GitHub environment whose approvals are public;
-- an offline, encrypted escrow copy of the key exists with a second custodian
-  (custodian to be named on this page once appointed);
+- an encrypted offline escrow with a second custodian is a planned control; implementation is not publicly confirmed;
 - every badge expires on its own after 12 months.
 
 The expiry doubles as a dead man's switch: every signing run needs a human approval,
@@ -33,9 +32,7 @@ self-approval. It defends against stolen credentials and runaway automation, not
 against the maintainer. What defends against the maintainer is that every artifact —
 every badge, probe record, ledger entry and key rotation — is public and verifiable.
 
-The maintainer discloses their employer and affiliations in this file before reviewing any
-application from an affiliated vendor; such applications are flagged on the PR and
-left open for public comment for 14 days before signing.
+Reviewers disclose conflicts and recuse themselves under the [approved conflict policy](/governance/CONFLICT_OF_INTEREST). If no independent reviewer is available, defer the affected decision.
 
 **Growing beyond one maintainer is the plan, not the exception.** The machinery is
 already multi-maintainer: every [ledger](#the-review-ledger) entry names the
@@ -177,7 +174,7 @@ public leaderboard.
 
 The Initiative's Ed25519 private seed is generated offline and stored as a GitHub
 **environment** secret (`OpenAuthCert-signing`), read only by the gated signing
-jobs, plus one encrypted offline escrow copy held with a second custodian. It never
+jobs. Independent encrypted offline escrow is a planned control, not a confirmed appointment. It never
 appears in CI logs or the repository. The public key is committed at
 `specs/badge-spec/public.pem` and served at
 <a href="https://openauthcert.org/public_key.pem"><code>/public_key.pem</code></a>.
@@ -196,13 +193,9 @@ and when the trust root changed.
 A vendor who believes a revocation or denial is wrong opens a
 [dispute issue](https://github.com/openauthcert/openauthcert/issues/new?template=dispute.yml)
 (see [contact](https://openauthcert.org/contact)). Where the decision rests on probe results, the probe is
-re-run in the open and the fresh evidence is posted on the issue. Target first
-response: within 14 days.
+re-run in the open and the fresh evidence is posted on the issue. No fixed response SLA is promised.
 
-Appeals are decided by the same maintainer who made the original decision — there
-is no separate body. What keeps this honest is that both the decision and the
-appeal happen in public, against published evidence, and the full record stays in
-Git. A revoked product may re-apply through the normal
+Appeals require independent review under the [approved governance policy](/governance/GOVERNANCE). If independent review is unavailable, defer the contested decision. Publish non-sensitive rationale and protect confidential evidence. A revoked product may re-apply through the normal
 [application process](https://openauthcert.org/apply) once the certified behavior is restored.
 
 ## Policy changes
