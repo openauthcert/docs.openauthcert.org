@@ -5,8 +5,8 @@ Official documentation for OpenAuthCert.
 ## Technical documentation
 
 - [Overview](/docs/)
-- [Faq](/docs/faq)
-- [Spec](/docs/spec)
+- [FAQ](/docs/faq)
+- [Badge specification](/docs/spec)
 - [Review Criteria](/docs/review-criteria)
 - [Operations](/docs/operations)
 - [Governance](/docs/governance)

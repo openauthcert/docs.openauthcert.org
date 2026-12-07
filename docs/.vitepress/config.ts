@@ -3,7 +3,10 @@ export default defineConfig({
  title: 'OpenAuthCert Docs', lang: 'en-US', base: '/',
  description: 'Open Authentication Certification Initiative documentation',
  sitemap: { hostname: 'https://docs.openauthcert.org' },
+ head: [['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }], ['meta', { name: 'theme-color', content: '#4F46E5' }]],
  themeConfig: {
+    logo: '/favicon.svg',
+    outline: { level: [2, 3] },
     sidebar: [
   {
     "text": "Technical documentation",
@@ -13,11 +16,11 @@ export default defineConfig({
         "link": "/docs/"
       },
       {
-        "text": "Faq",
+        "text": "FAQ",
         "link": "/docs/faq"
       },
       {
-        "text": "Spec",
+        "text": "Badge specification",
         "link": "/docs/spec"
       },
       {
