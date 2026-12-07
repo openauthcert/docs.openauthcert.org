@@ -2,6 +2,11 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
  title: 'OpenAuthCert Docs', lang: 'en-US', base: '/',
  description: 'Open Authentication Certification Initiative documentation',
+ transformPageData(pageData) {
+   const path = pageData.relativePath.replace(/index\.md$/, '').replace(/\.md$/, '.html')
+   pageData.frontmatter.head ??= []
+   pageData.frontmatter.head.push(['link', { rel: 'canonical', href: 'https://docs.openauthcert.org/' + path }])
+ },
  sitemap: { hostname: 'https://docs.openauthcert.org' },
  head: [['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }], ['meta', { name: 'theme-color', content: '#4F46E5' }]],
  themeConfig: {
