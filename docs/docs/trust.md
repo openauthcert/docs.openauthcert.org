@@ -5,9 +5,7 @@ description: What an OpenAuthCert signature proves, what it doesn't, and how aut
 
 # Trust model
 
-<script setup lang="ts">
-import KeyHistory from '../.vitepress/theme/components/KeyHistory.vue'
-</script>
+
 
 OpenAuthCert badges are portable proof objects: vendors embed them, customers verify
 them offline, and the community audits every change in the public registry.
