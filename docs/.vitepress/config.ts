@@ -13,6 +13,7 @@ export default defineConfig({
     logo: '/favicon.svg',
     outline: { level: [2, 3] },
     sidebar: [
+  { text: 'Contribute', items: [{ text: 'Contributor guide', link: '/contribute/' }] },
   {
     "text": "Technical documentation",
     "items": [

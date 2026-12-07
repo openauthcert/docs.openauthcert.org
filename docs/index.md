@@ -43,3 +43,7 @@ Official documentation for OpenAuthCert.
 
 - [Brand Usage Guidelines](/branding/BRAND_USAGE_GUIDELINES)
 - [Badge Usage](/branding/BADGE_USAGE)
+
+## Contribute
+
+- [Contributor guide](/contribute/)
