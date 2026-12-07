@@ -1,6 +1,6 @@
 # Conflict of interest policy
 
-Status: proposed for maintainer approval.
+Status: approved by the maintainer on 2026-12-08; effective upon merge of this revision.
 
 Applies to maintainers, reviewers, contributors acting in decision-making roles and future advisory members.
 
