@@ -55,12 +55,19 @@ jobs:
     needs: deploy
     runs-on: ubuntu-latest
     steps:
-      - name: Check published documentation
+      - name: Checkout SHA-256 repository
+        env:
+          SOURCE_REPO: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          SOURCE_REF: ${{ github.event_name == 'pull_request' && format('refs/heads/{0}', github.head_ref) || github.ref }}
+          EXPECTED_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         shell: bash
         run: |
           set -euo pipefail
-          base=https://docs.openauthcert.org
-          for path in '/branding/BADGE_USAGE' '/branding/BRAND_USAGE_GUIDELINES' '/docs/badge-usage' '/docs/faq' '/docs/governance' '/docs/' '/docs/operations' '/docs/review-criteria' '/docs/spec' '/docs/trust' '/governance/ADVISORY_BOARD_CHARTER' '/governance/CONFLICT_OF_INTEREST' '/governance/GOVERNANCE' '/governance/INDEPENDENCE_POLICY' '/governance/' '/' '/partnerships/PARTNERS' '/partnerships/PARTNERSHIP_AGREEMENT' '/partnerships/PARTNERSHIP_CHARTER' '/partnerships/PARTNERSHIP_FRAMEWORK' '/partnerships/PARTNERSHIP_PROSPECTUS' '/partnerships/PARTNER_CODE_OF_CONDUCT' '/partnerships/README' '/sponsorship/SPONSORSHIP_POLICY' '/strategy/ECOSYSTEM_ROADMAP' '/strategy/STRATEGIC_MASTER_PLAN_2027' /sitemap.xml; do
-            curl --fail --silent --show-error --location --retry 5 --retry-all-errors --retry-delay 5 --max-time 30 "$base$path" -o /dev/null
-            echo "OK $path"
-          done
+          git init --object-format=sha256 .
+          git remote add origin "https://github.com/${SOURCE_REPO}.git"
+          git fetch --no-tags --depth=1 origin "$SOURCE_REF"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse --show-object-format)" = sha256
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+      - name: Check published documentation
+        run: python3 scripts/check-deployment.py
