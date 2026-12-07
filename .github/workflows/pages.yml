@@ -28,6 +28,14 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - name: Export generated dependency lockfile
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dependency-lockfile
+          path: package-lock.json
+          if-no-files-found: error
+          retention-days: 7
       - run: npm run build
       - name: Validate generated internal links and anchors
         run: python3 scripts/check-links.py
