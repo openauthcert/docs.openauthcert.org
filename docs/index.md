@@ -1,5 +1,45 @@
 # Open Authentication Certification Initiative
 
-Documentation portal for OpenAuthCert. The existing [certification documentation](https://openauthcert.org/docs/) remains authoritative during migration.
+Official documentation for OpenAuthCert.
 
-[Return to the main website](https://openauthcert.org).
+## Technical documentation
+
+- [Overview](/docs/)
+- [Faq](/docs/faq)
+- [Spec](/docs/spec)
+- [Review Criteria](/docs/review-criteria)
+- [Operations](/docs/operations)
+- [Governance](/docs/governance)
+- [Trust](/docs/trust)
+- [Badge Usage](/docs/badge-usage)
+
+## Governance
+
+- [Governance](/governance/GOVERNANCE)
+- [Independence Policy](/governance/INDEPENDENCE_POLICY)
+- [Conflict Of Interest](/governance/CONFLICT_OF_INTEREST)
+- [Advisory Board Charter](/governance/ADVISORY_BOARD_CHARTER)
+
+## Strategy
+
+- [Strategic Master Plan 2027](/strategy/STRATEGIC_MASTER_PLAN_2027)
+- [Ecosystem Roadmap](/strategy/ECOSYSTEM_ROADMAP)
+
+## Partnerships
+
+- [Overview](/partnerships/README)
+- [Partnership Charter](/partnerships/PARTNERSHIP_CHARTER)
+- [Partnership Framework](/partnerships/PARTNERSHIP_FRAMEWORK)
+- [Partner Code Of Conduct](/partnerships/PARTNER_CODE_OF_CONDUCT)
+- [Partnership Agreement](/partnerships/PARTNERSHIP_AGREEMENT)
+- [Partnership Prospectus](/partnerships/PARTNERSHIP_PROSPECTUS)
+- [Partners](/partnerships/PARTNERS)
+
+## Sponsorship
+
+- [Sponsorship Policy](/sponsorship/SPONSORSHIP_POLICY)
+
+## Branding
+
+- [Brand Usage Guidelines](/branding/BRAND_USAGE_GUIDELINES)
+- [Badge Usage](/branding/BADGE_USAGE)
