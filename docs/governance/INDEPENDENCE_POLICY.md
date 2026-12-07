@@ -1,6 +1,6 @@
 # Certification independence policy
 
-Status: proposed for maintainer approval.
+Status: approved by the maintainer on 2026-12-08; effective upon merge of this revision.
 
 The Open Authentication Certification Initiative evaluates products and versions against its published criteria. Certification is not a general security assurance, protocol conformance accreditation or endorsement by a standards body.
 

@@ -1,6 +1,6 @@
 # Governance
 
-Status: proposed for maintainer approval.
+Status: approved by the maintainer on 2026-12-08; effective upon merge of this revision.
 
 ## Authority and scope
 The Open Authentication Certification Initiative is an independent initiative. The OpenAuthCert Foundation is planned and pending legal registration. Until formal delegation, the maintainer retains operational approval authority; this does not establish authority to bind a nonexistent legal entity.
@@ -22,4 +22,4 @@ Record material decisions, rationale, evidence, conflicts, responsible reviewer 
 Submit a request through the public repository's issue process, identifying the affected decision and supporting evidence. Do not post secrets or personal data. Sensitive submissions require an agreed private channel. Acknowledge and record the request, assess conflicts, seek an independent reviewer, document the outcome and publish an appropriate non-sensitive correction or rationale. If independent review is unavailable, defer the contested decision rather than claim independent resolution. No fixed response SLA is promised.
 
 ## Policy maintenance
-Review annually and following material incidents. Changes require maintainer approval and public version history. See [independence](INDEPENDENCE_POLICY.md) and [conflicts](CONFLICT_OF_INTEREST.md).
+Review annually and following material incidents. Review access, risks and conflicts quarterly. Changes require maintainer approval and public version history. See [independence](INDEPENDENCE_POLICY.md) and [conflicts](CONFLICT_OF_INTEREST.md).

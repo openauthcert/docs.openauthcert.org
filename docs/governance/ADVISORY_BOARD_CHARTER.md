@@ -1,6 +1,6 @@
 # Technical advisory board charter
 
-Status: proposed; the board is not yet constituted.
+Status: approved by the maintainer on 2026-12-08; effective upon merge of this revision. The board is not yet constituted.
 
 ## Mandate
 Provide nonbinding advice on open authentication standards, interoperability, evidence quality, accessibility, ecosystem development and strategic priorities. The board does not issue, renew or revoke badges, decide appeals, approve spending or bind the initiative.
