@@ -10,3 +10,9 @@ The Open Authentication Certification Initiative (OpenAuthCert) welcomes collabo
 - [Confirmed partners](PARTNERS.md)
 
 No partnership implies certification, accreditation or endorsement. The Foundation is pending legal registration. No external commitments are authorized by these drafts.
+
+## Participation process
+
+- [Onboarding](ONBOARDING.md)
+- [Due diligence](DUE_DILIGENCE.md)
+- [Institutional engagement](INSTITUTIONAL_ENGAGEMENT.md)

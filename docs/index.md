@@ -43,3 +43,13 @@ Official documentation for OpenAuthCert.
 
 - [Brand Usage Guidelines](/branding/BRAND_USAGE_GUIDELINES)
 - [Badge Usage](/branding/BADGE_USAGE)
+
+## Contribute
+
+- [Contributor guide](/contribute/)
+
+## Ecosystem development — proposed
+
+- [Interoperability lab](/strategy/INTEROPERABILITY_LAB)
+- [Open Authentication Pledge](/strategy/OPEN_AUTHENTICATION_PLEDGE)
+- [Transparency report methodology](/strategy/TRANSPARENCY_REPORT_METHOD)
