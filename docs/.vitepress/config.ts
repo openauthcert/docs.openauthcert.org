@@ -115,7 +115,10 @@ export default defineConfig({
       {
         "text": "Partners",
         "link": "/partnerships/PARTNERS"
-      }
+      },
+      { text: "Onboarding", link: "/partnerships/ONBOARDING" },
+      { text: "Due diligence", link: "/partnerships/DUE_DILIGENCE" },
+      { text: "Institutional engagement", link: "/partnerships/INSTITUTIONAL_ENGAGEMENT" }
     ]
   },
   {
