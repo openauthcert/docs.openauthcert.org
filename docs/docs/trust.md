@@ -98,13 +98,13 @@ rotation — and it will be recorded in the key history below like any other rot
 Every rotation of the Initiative's signing key is recorded in
 [`specs/badge-spec/key-history.json`](https://github.com/openauthcert/openauthcert/blob/main/specs/badge-spec/key-history.json)
 — appended automatically by the `rotate-key` workflow, in the same reviewable PR that
-re-signs the registry — and rendered here from that file, so anyone can tell at a
-glance whether, and when, the key has changed:
+re-signs the registry — and published in that authoritative file, so anyone can tell
+whether, and when, the key has changed:
 
 [View the authoritative signing key history](https://github.com/openauthcert/OpenAuthCert/blob/main/specs/badge-spec/key-history.json).
 
 To check that the key you downloaded is the current one, compare its fingerprint
-against the table:
+against the current fingerprint in the linked key history:
 
 ```bash
 openssl pkey -pubin -in public_key.pem -outform DER | openssl dgst -sha256 -c
