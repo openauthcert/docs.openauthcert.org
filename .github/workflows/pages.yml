@@ -29,6 +29,8 @@ jobs:
           node-version: '22'
       - run: npm install --no-audit --no-fund
       - run: npm run build
+      - name: Validate generated internal links and anchors
+        run: python3 scripts/check-links.py
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
@@ -49,3 +51,25 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+  smoke-test:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout SHA-256 repository
+        env:
+          SOURCE_REPO: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
+          SOURCE_REF: ${{ github.event_name == 'pull_request' && format('refs/heads/{0}', github.head_ref) || github.ref }}
+          EXPECTED_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init --object-format=sha256 .
+          git remote add origin "https://github.com/${SOURCE_REPO}.git"
+          git fetch --no-tags --depth=1 origin "$SOURCE_REF"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse --show-object-format)" = sha256
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+      - name: Verify public documentation pages
+        run: python3 scripts/check-deployment.py
+
