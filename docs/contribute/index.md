@@ -15,7 +15,7 @@ The Open Authentication Certification Initiative welcomes contributions to acces
 
 ## Documentation contributions
 
-Fork the documentation repository, create a branch, and make focused changes in English. Use Node.js 22, run npm install, npm run build and python3 scripts/check-links.py before opening a pull request. Preserve policy disclaimers and distinguish proposed policies from adopted ones. Do not publish private information or unconfirmed partnerships.
+Fork the documentation repository, create a branch, and make focused changes in English. Use Node.js 22, run npm ci, npm run build and python3 scripts/check-links.py before opening a pull request. Preserve policy disclaimers and distinguish proposed policies from adopted ones. Do not publish private information or unconfirmed partnerships.
 
 ## Certification contributions
 
