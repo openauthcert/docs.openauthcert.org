@@ -12,6 +12,7 @@ guidance. The registry, verifier and application process live on
 - [Review criteria](/docs/review-criteria)
 - [Maintainer operations](/docs/operations)
 - [Badge usage policy](/docs/badge-usage)
+- [Apply for certification ↗](https://openauthcert.org/apply)
 - [FAQ](/docs/faq)
 
 ## Governance & trust
