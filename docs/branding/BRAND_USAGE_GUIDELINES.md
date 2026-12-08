@@ -13,6 +13,6 @@ Accurate editorial references and lawful commentary are not restricted by this p
 Public relationship claims and logo use require mutual written consent and approved wording. Identify the actual relationship (partner or sponsor), not a certification. Remove or correct outdated claims when the relationship ends. No new partner or sponsor logo lockups are approved by this document.
 
 ## Certification marks
-The [official badge usage policy](https://openauthcert.org/docs/badge-usage) controls certification mark display. See [badge usage guidance](BADGE_USAGE.md). This document does not modify technical certification requirements or grant a blanket trademark license.
+The [official badge usage policy](/docs/badge-usage) controls certification mark display. See [badge usage guidance](BADGE_USAGE.md). This document does not modify technical certification requirements or grant a blanket trademark license.
 
 Report suspected misuse through the public repository issue process for non-sensitive matters; agree a private channel for sensitive evidence. Review and document corrective action under applicable policies.

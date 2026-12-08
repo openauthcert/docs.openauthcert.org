@@ -1,6 +1,6 @@
 # Certification badge usage guidance
 
-Status: proposed organizational cross-reference. The [official badge usage policy](https://openauthcert.org/docs/badge-usage) and [current badge specification](https://github.com/openauthcert/OpenAuthCert/tree/main/specs/badge-spec) remain authoritative.
+Status: proposed organizational cross-reference. The [official badge usage policy](/docs/badge-usage) and [current badge specification](https://github.com/openauthcert/openauthcert/tree/main/specs/badge-spec) remain authoritative.
 
 For vendors and resellers representing a product as certified:
 

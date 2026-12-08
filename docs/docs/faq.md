@@ -96,12 +96,14 @@ request.
 <details class="faq">
 <summary>Can I dispute a revocation or denial?</summary>
 
-Yes. Open a [dispute issue](https://openauthcert.org/contact) — where the badge declares live
-`checks`, the probe re-runs in the open; the target for a first response is 14
-days. Appeals are decided by the same maintainer who made the original
-decision (there is no separate body); what keeps that honest is that both
-happen in public, against published evidence, with the full record in Git —
-see [disputes and appeals](/docs/governance#disputes-and-appeals). A revoked
+Yes. Open a [dispute issue](https://github.com/openauthcert/openauthcert/issues/new?template=dispute.yml) —
+where the badge declares live `checks`, the probe re-runs in the open; the
+target for a first response is 14 days (a target, not a guarantee). Appeals
+require an independent reviewer; when none is available, the contested
+decision is deferred rather than re-decided by the person who made it. What
+keeps that honest is that everything happens in public, against published
+evidence, with the full record in Git — see
+[disputes and appeals](/docs/governance#disputes-and-appeals). A revoked
 product may re-apply once the certified behavior is restored.
 
 </details>

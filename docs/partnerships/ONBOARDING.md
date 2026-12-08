@@ -1,6 +1,6 @@
 # Partnership onboarding
 
-Status: proposed, subject to maintainer approval. The Foundation is pending legal registration.
+Status: proposed, subject to maintainer approval. The OpenAuthCert Foundation is planned; it is not yet legally registered and no registration has been filed (jurisdiction under research).
 
 ## Express interest
 

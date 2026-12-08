@@ -1,9 +1,9 @@
 ---
-title: Governance
+title: Certification governance
 description: How the OpenAuthCert Initiative reviews, signs, renews and revokes certifications — including the nightly compliance probe and the 7-strike automatic revocation.
 ---
 
-# Governance
+# Certification governance
 
 The **OpenAuthCert Initiative** stewards badge issuance, renewal, revocation and
 evidence integrity, vendor-neutral by process. Everything happens in the open: the
@@ -193,7 +193,8 @@ and when the trust root changed.
 A vendor who believes a revocation or denial is wrong opens a
 [dispute issue](https://github.com/openauthcert/openauthcert/issues/new?template=dispute.yml)
 (see [contact](https://openauthcert.org/contact)). Where the decision rests on probe results, the probe is
-re-run in the open and the fresh evidence is posted on the issue. No fixed response SLA is promised.
+re-run in the open and the fresh evidence is posted on the issue. The target
+for a first response is 14 days — a target, not a guarantee.
 
 Appeals require independent review under the [approved governance policy](/governance/GOVERNANCE). If independent review is unavailable, defer the contested decision. Publish non-sensitive rationale and protect confidential evidence. A revoked product may re-apply through the normal
 [application process](https://openauthcert.org/apply) once the certified behavior is restored.

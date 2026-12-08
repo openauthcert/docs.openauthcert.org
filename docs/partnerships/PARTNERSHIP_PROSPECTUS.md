@@ -16,4 +16,4 @@ A shared opportunity to improve evidence quality, accessibility and interoperabi
 ## Next steps
 For non-sensitive expressions of interest, use the public OpenAuthCert repository issue process after the program is approved. Do not submit confidential details publicly; agree a private channel first. Scope and participation require mutual written confirmation and maintainer approval.
 
-The planned Foundation is pending legal registration. No legal or financial commitment is made by this prospectus.
+The OpenAuthCert Foundation is planned; it is not yet legally registered and no registration has been filed (jurisdiction under research). No legal or financial commitment is made by this prospectus.
