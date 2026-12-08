@@ -9,7 +9,7 @@ The Open Authentication Certification Initiative (OpenAuthCert) welcomes collabo
 - [Prospectus](PARTNERSHIP_PROSPECTUS.md)
 - [Confirmed partners](PARTNERS.md)
 
-No partnership implies certification, accreditation or endorsement. The Foundation is pending legal registration. No external commitments are authorized by these drafts.
+No partnership implies certification, accreditation or endorsement. The OpenAuthCert Foundation is planned; it is not yet legally registered and no registration has been filed (jurisdiction under research). No external commitments are authorized by these drafts.
 
 ## Participation process
 

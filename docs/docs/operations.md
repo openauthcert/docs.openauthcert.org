@@ -40,7 +40,7 @@ hand-edit the registry.
 
 ::: danger Never merge `evidence-data` into `main`
 `evidence-data` is an append-only bot branch holding nightly probe output. A PR
-from it must never be merged into `main` (it happened once — PR #5 — and had to
+from it must never be merged into `main` (it happened twice — PR #5 and PR #51 — and had to
 be cleaned up). If such a PR appears, close it.
 :::
 
