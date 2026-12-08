@@ -66,6 +66,7 @@ export default defineConfig({
           { text: 'Review criteria', link: '/docs/review-criteria' },
           { text: 'Maintainer operations', link: '/docs/operations' },
           { text: 'Badge usage policy', link: '/docs/badge-usage' },
+          { text: 'Apply for certification \u2197', link: 'https://openauthcert.org/apply' },
           { text: 'FAQ', link: '/docs/faq' },
         ],
       },
